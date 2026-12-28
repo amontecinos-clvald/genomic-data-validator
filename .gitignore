@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/
+audit*/
+*.bam
+*.bcf
+*.cram
+*.fastq.gz
+*.fq.gz
+*.vcf.gz

@@ -1,0 +1,2 @@
+sample_id	read1	read2	status	reads_or_pairs	detail
+demo	sample_R1.fastq	sample_R2.fastq	PASS	2	paired read identifiers, order and counts checked

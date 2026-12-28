@@ -1,0 +1,5 @@
+path	format	bytes	sha256	validation	records	detail
+reference.fasta	FASTA	30	4c6a8ee1a8fc0ccd0556a31d1398eaae2e3288c4a2a47fbf34eb94631bd3f66b	PASS	1	sequence structure and alphabet
+sample_R1.fastq	FASTQ	60	6e8502e560113271ed0509d4b35cb7d5bd983993868123acd44ee3c7ade287a0	PASS	2	read structure and quality length
+sample_R2.fastq	FASTQ	60	63775e23b48efc95aa4d69f6e9c3ed3b90cbadf141deae015f2870a1069ad077	PASS	2	read structure and quality length
+variants.vcf	VCF	198	6f1071526ba5937f2431e127b33cc9adff06bf734346e32a6b8fc9f33d54d467	PASS	1	basic header and record structure; not full VCF semantics

@@ -1,0 +1,26 @@
+{
+  "version": "0.1.0",
+  "status": "PASS",
+  "files": 4,
+  "total_bytes": 348,
+  "formats": {
+    "FASTA": 1,
+    "FASTQ": 2,
+    "VCF": 1
+  },
+  "validation": {
+    "PASS": 4,
+    "FAIL": 0,
+    "NOT_VALIDATED": 0
+  },
+  "errors": 0,
+  "warnings": 0,
+  "expected_manifest": true,
+  "samples_checked": true,
+  "tool_versions": {
+    "samtools": "samtools 1.22.1",
+    "bcftools": "bcftools 1.20"
+  },
+  "python": "3.14.4",
+  "fasta_alphabet": "auto"
+}
